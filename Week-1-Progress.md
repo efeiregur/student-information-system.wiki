@@ -1,4 +1,4 @@
-# Week 1 Progress (25.11 – 01.12)
+# Week 1 Progress (25.11 – 02.12)
 
 ## Done
 - Created GitHub and Docker Hub accounts with my school email
