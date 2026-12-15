@@ -27,6 +27,9 @@ Next: update, delete, validation, logging.
 - Wrote INSTALL.md and MANUAL.md, finalized README
 - Pushed the final image to Docker Hub (latest + v1.0)
 - Merged develop into main and tagged v1.0
+- Decided not to build a multi-arch image: the project requirements only ask
+  for a publicly accessible image, so the single-arch (arm64) image is kept to
+  avoid extra scope. This replaces the multi-arch plan from Week 1 and Week 2.
 
 The project is complete: full CRUD on PostgreSQL in Docker, orchestrated with
 Bash scripts, tested, documented and running in CI.
