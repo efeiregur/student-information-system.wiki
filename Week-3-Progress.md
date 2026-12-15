@@ -14,3 +14,19 @@
 - Switched to GitHub CLI for the whole branch-PR-merge loop
 
 Next: update, delete, validation, logging.
+
+## 15.12
+- Implemented the remaining CRUD commands: update and delete
+- Added input validation (id, email format, field lengths)
+- Added operation and error logging to logs/sis.log
+- Added 15 unit tests for validation and logger
+- Added a GitHub Actions CI pipeline (build + tests), green on every push and PR
+- Found and fixed a bug: the Docker image build broke after the test target was
+  added, because the image does not copy tests/. Guarded the test target with
+  if(EXISTS), so a clean build works again
+- Wrote INSTALL.md and MANUAL.md, finalized README
+- Pushed the final image to Docker Hub (latest + v1.0)
+- Merged develop into main and tagged v1.0
+
+The project is complete: full CRUD on PostgreSQL in Docker, orchestrated with
+Bash scripts, tested, documented and running in CI.
